@@ -5,6 +5,13 @@ tapos ikaw ang mag-a-approve sa dashboard. Nasa computer mo lahat ng files.
 
 ![AI Office](docs/office.jpg)
 
+## Panoorin muna (2 minuto)
+
+https://github.com/user-attachments/assets/5f05b392-ab98-47ca-9e71-45e5ca73180d
+
+Mula download hanggang approve, kasama ang edit ni Kath. May captions, walang boses.
+Ayaw mag-play? [I-download ang video](https://github.com/Reodelbasalan/ai-office/raw/media/ai-office-tutorial.mp4) (8 MB).
+
 ## Ang basic team
 
 | Bot | Trabaho | Subukan mong sabihin |
