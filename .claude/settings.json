@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node office.js status:*)", "Bash(node office.js say:*)", "Bash(node office.js list:*)", "Bash(node office.js check:*)", "Bash(node office.js doctor)",
+      "PowerShell(node office.js status:*)", "PowerShell(node office.js say:*)", "PowerShell(node office.js list:*)", "PowerShell(node office.js check:*)", "PowerShell(node office.js doctor)"
+    ],
+    "ask": ["Bash(node office.js approve:*)", "PowerShell(node office.js approve:*)"]
+  },
+  "hooks": {
+    "SubagentStart": [{ "hooks": [{ "type": "command", "command": "node", "args": ["${CLAUDE_PROJECT_DIR}/office.js", "hook"], "timeout": 10 }] }],
+    "SubagentStop": [{ "hooks": [{ "type": "command", "command": "node", "args": ["${CLAUDE_PROJECT_DIR}/office.js", "hook"], "timeout": 10 }] }]
+  }
+}

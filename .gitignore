@@ -1,0 +1,14 @@
+# Sa'yo lang ang mga ito: hindi sumasama kapag nag-push ka
+/data/
+/office.config.json
+/work/**
+!/work/*/
+!/work/*/.gitkeep
+/inbox/**
+!/inbox/*/
+!/inbox/*/.gitkeep
+/playbook/brands/*
+!/playbook/brands/sample-brand/
+/.claude/settings.local.json
+.env
+*.tmp

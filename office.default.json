@@ -1,0 +1,16 @@
+{
+  "name": "AI Office",
+  "owner": "Boss",
+  "port": 4321,
+  "brands": { "sample-brand": "Sample Brand" },
+  "bots": {
+    "ria":   { "name": "Ria",   "role": "Executive assistant", "color": "#A16207", "glow": "#FDE68A", "skin": "ria",   "dept": "lobby" },
+    "zhenj": { "name": "Zhenj", "role": "Content planner",     "color": "#0E8A7A", "glow": "#5EEAD4", "skin": "zhenj", "dept": "strategy" },
+    "dell":  { "name": "Dell",  "role": "Creative strategist", "color": "#C2410C", "glow": "#FDBA74", "skin": "dell",  "dept": "strategy" },
+    "bojo":  { "name": "Bojo",  "role": "Copywriter",          "color": "#7C3AED", "glow": "#C4B5FD", "skin": "bojo",  "dept": "creative" },
+    "kath":  { "name": "Kath",  "role": "AI video editor",     "color": "#0E7490", "glow": "#67E8F9", "skin": "kath",  "dept": "creative" },
+    "mina":  { "name": "Mina",  "role": "Poster",              "color": "#DB2777", "glow": "#F9A8D4", "skin": "mina",  "dept": "social" },
+    "chibu": { "name": "Chibu", "role": "Ads + data",          "color": "#2563EB", "glow": "#93C5FD", "skin": "chibu", "dept": "data" },
+    "kevin": { "name": "Kevin", "role": "Finance",             "color": "#B45309", "glow": "#FCD34D", "skin": "kevin", "dept": "data" }
+  }
+}
