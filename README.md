@@ -5,11 +5,11 @@ tapos ikaw ang mag-a-approve sa dashboard. Nasa computer mo lahat ng files.
 
 ![AI Office](docs/office.jpg)
 
-## Panoorin muna (2 minuto)
+## Panoorin muna (3 minuto)
 
-https://github.com/user-attachments/assets/5f05b392-ab98-47ca-9e71-45e5ca73180d
+https://github.com/user-attachments/assets/7a68f2f8-f2ed-4f81-a5d2-bdadc8977f61
 
-Mula download hanggang approve, kasama ang edit ni Kath. May captions, walang boses.
+Mula install hanggang approve, kasama ang edit ni Kath. May captions, walang boses.
 Ayaw mag-play? [I-download ang video](https://github.com/Reodelbasalan/ai-office/raw/media/ai-office-tutorial.mp4) (8 MB).
 
 ## Ang basic team
@@ -31,21 +31,22 @@ Kulang? [Gumawa ng sarili mong agent](docs/GUMAWA-NG-AGENT.md). Magkakaroon din 
 
 1. **Claude account na may Claude Code** (Pro, Max, Team o Enterprise, o Anthropic Console). Hindi kasama ang Claude Code sa free plan.
 2. **Claude Code**: [paano i-install](https://code.claude.com/docs/en/setup)
-3. **Node.js 18 pataas**: i-download ang LTS sa [nodejs.org](https://nodejs.org)
+3. **Node.js 18 pataas**: sa [nodejs.org/en/download](https://nodejs.org/en/download), piliin ang **Windows Installer (.msi)** o ang para sa Mac
 4. Para kay Kath lang: **FFmpeg** (libre). Tutulungan ka niyang i-install.
 
 ## Simulan
 
-**1. I-download.** Sa GitHub page na ito: **Code → Download ZIP**, tapos i-extract sa Documents.
+**1. I-download.** Sa GitHub page na ito: **Code → Download ZIP**. Ilipat ang ZIP sa Documents, right-click → **Extract All**.
+Buksan ang folder kung saan nakikita mo ang `start.bat`. Iyon ang folder na gagamitin sa lahat ng susunod na hakbang.
 
 **2. Buksan ang dashboard.**
-- **Windows:** i-double click ang `start.bat`. Kung may babala ang Windows, i-click ang **More info → Run anyway**.
+- **Windows:** i-double click ang `start.bat`. Kung may babala ang Windows, i-click ang **More info → Run anyway**. Gawin lang ito kung sa GitHub page na ito mo kinuha ang file.
 - **Mac o Linux:** buksan ang Terminal sa folder, tapos i-type ang `sh start.command`.
 
 Lalabas ang office sa browser mo. Huwag isara ang maliit na window habang ginagamit ito.
 
 **3. Buksan ang Claude Code sa parehong folder.**
-- **Claude desktop app:** Code tab → piliin ang folder na ito.
+- **Claude desktop app** ([i-download](https://claude.com/download)): Code tab → **Local** → piliin ang folder na ito.
 - **Terminal:** pumunta sa folder, tapos i-type ang `claude`.
 
 Kapag nagtanong kung pinagkakatiwalaan mo ang folder, basahin muna at piliin ang trust. Kailangan ito para gumalaw ang status ng bots.
