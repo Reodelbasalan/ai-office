@@ -5,12 +5,12 @@ tapos ikaw ang mag-a-approve sa dashboard. Nasa computer mo lahat ng files.
 
 ![AI Office](docs/office.jpg)
 
-## Panoorin muna (3 minuto)
+## Panoorin muna (mga 4 na minuto)
 
-https://github.com/user-attachments/assets/7a68f2f8-f2ed-4f81-a5d2-bdadc8977f61
+https://github.com/user-attachments/assets/b4bb3031-c8dc-419f-87de-252d57547d45
 
-Mula install hanggang approve, kasama ang edit ni Kath. May captions, walang boses.
-Ayaw mag-play? [I-download ang video](https://github.com/Reodelbasalan/ai-office/raw/media/ai-office-tutorial.mp4) (8 MB).
+Mula install hanggang approve, kasama ang edit ni Kath. May captions at Taglish na voice over (AI ang boses).
+Ayaw mag-play? [Panoorin sa Google Drive](https://drive.google.com/file/d/1S0Iz-i9-NKWPf0igwxpbORkuofm8TAzG/view).
 
 ## Ang basic team
 
